@@ -1,0 +1,20 @@
+name: super_tic_tac_toe
+description: "Super 井字棋 — 每人3子，落第4子时最早的消失"
+publish_to: 'none'
+version: 2.0.0+1
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+  web_socket_channel: ^3.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
